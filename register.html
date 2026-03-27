@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIMB Event - Register</title>
+</head>
+<body>
+    <header>
+        <img src="./Images/IIMB Logo.png" alt="IIMB Logo" height="80px">
+
+        <h1>Welcome To IIMB Fest</h1>
+        <h2>Get Ready for 3 days of Non-Stop Fun</h2>
+    </header>
+    <br><hr><br>
+    <nav>
+        <a href="./index.html">Click here to go back to homepage</a>
+    </nav>
+    <br>
+    <main>
+        <h2>Register For Fest</h2>
+        <section>
+            <form action="/register">
+            <label for="name">Enter Your Name:</label>
+            <input type="text" name="name" id="name" minlength="2" maxlength="16" required>
+            <br><br>
+            <label for="email">Enter Your Email:</label>
+            <input type="email" name="email" id="email" required>
+            <br><br>
+            <label for="size">Choose Your T-Shirt Size</label>
+            <select name="size" id="size" required>
+                <option value="">please select option</option>
+                <option value="34">34</option>
+                <option value="36">36</option>
+                <option value="38">38</option>
+                <option value="40">40</option>
+            </select>
+            <br><br>
+            <label for="alumni">Alumni</label>
+            <input type="radio" name="attendee_type" id="alumni" value="alumni">
+            <br>
+            <label for="student">Student</label>
+            <input type="radio" name="attendee_type" id="student" value="student">
+            <br><br>
+            <input type="checkbox" value="agree" name="tnc" id="tnc" required>
+            <label for="tnc">Please agree to the Terms And Conditions</label>
+            <br><br>
+            <button type="submit">Submit Form</button>
+        </form>
+        </section>
+    </main>
+    
+</body>
+</html>
